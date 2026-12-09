@@ -1,5 +1,4 @@
 # personal_finance_assistant
-#  Personal Finance Assistant
 
 An AI-powered personal finance tool that turns a raw bank statement into a categorized transaction table, an interactive spending chart, and a plain-English budget report with savings tips. Built with **Google Gemini**, **Gradio**, **Pandas**, and **Plotly**, and designed to run in Google Colab.
 
